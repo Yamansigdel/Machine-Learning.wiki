@@ -1,16 +1,13 @@
- ### Welcome to the Machine-Learning wiki!
-<br>
+### Welcome to the Machine-Learning Wiki!
+
 **Date: 2080/12/29 and 2080/12/30**
-<br>
-Learned about the basics of ML and it types like supervised, unsupervised,etc.
-<br>
 
-**Date: 2081/01/01 (Learning basic maths of related ML)**
-<br>
-work: Learn about the linear algebra and parts of it with their suboperations. One is, matrics and its operations. Known about the PCA for dimensionality reduction and other applications. Also, how eigen vectors are useful for model development. How transformations on pixel data helps for data preparation.
+Learned about the basics of ML and its types like supervised, unsupervised, etc.
 
-<br>
+**Date: 2081/01/01 (Learning basic maths related to ML)**
+
+Work: Learned about linear algebra and its components, including matrices and their operations. Explored PCA for dimensionality reduction and other applications. Also, explored how eigenvectors are useful for model development and how transformations on pixel data aid in data preparation.
+
 **Date: 2081/01/02**
-<br>
-work: Learn about multivariate calculus. Under this, i knew about differentiation and partial differentiation which helps for optimizating weights for loss function using gradient descent principle. Learned how number of iterations plays an act in closing the initial feature towards the target value.
-<br>
+
+Work: Learned about multivariate calculus, including differentiation and partial differentiation, which are useful for optimizing weights for the loss function using the gradient descent principle. Explored how the number of iterations affects the convergence of initial features towards the target value.
