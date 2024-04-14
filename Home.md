@@ -1,11 +1,9 @@
  ### Welcome to the Machine-Learning wiki!
-<br><br>
-
+<br>
 **Date: 2080/12/29 and 2080/12/30**
 <br>
 Learned about the basics of ML and it types like supervised, unsupervised,etc.
 <br>
-
 
 **Date: 2081/01/01 (Learning basic maths of related ML)**
 <br>
