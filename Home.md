@@ -11,3 +11,7 @@ Work: Learned about linear algebra and its components, including matrices and th
 **Date: 2081/01/02**
 
 Work: Learned about multivariate calculus, including differentiation and partial differentiation, which are useful for optimizing weights for the loss function using the gradient descent principle. Explored how the number of iterations affects the convergence of initial features towards the target value.
+
+**Date: 2081/01/03**
+
+Work: Learned about probability, its terminologies, types and Bayes Theorem with its application over the optimization and prediction_making process in Machine Learning Models. GaussianNaive model is used for evaluation metrics like classification reports and confusion matrix for the given dataset which uses probability. Iris Dataset is a classic dataset for testing and benchmarking algorithms. The day ends with a code implementing GaussianNaive.
