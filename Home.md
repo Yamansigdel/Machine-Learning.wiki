@@ -15,3 +15,8 @@ Work: Learned about multivariate calculus, including differentiation and partial
 **Date: 2081/01/03**
 
 Work: Learned about probability, its terminologies, types and Bayes Theorem with its application over the optimization and prediction_making process in Machine Learning Models. GaussianNaive model is used for evaluation metrics like classification reports and confusion matrix for the given dataset which uses probability. Iris Dataset is a classic dataset for testing and benchmarking algorithms. The day ends with a code implementing GaussianNaive.
+
+
+**Date: 2081/01/04**
+
+Work: Learned about statistics, its terminologies, types, entropy as impurity finder and information gain as the contributing factor to the dataset. About the hypothesis testing and pairplot to visualize the relationships between pairs of variables in a dataset.
