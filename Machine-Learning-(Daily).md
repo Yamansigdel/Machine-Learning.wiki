@@ -22,6 +22,6 @@ Work: Learned about probability, its terminologies, types and Bayes Theorem with
 Work: Learned about statistics, its terminologies, types, entropy as impurity finder and information gain as the contributing factor to the dataset. About the hypothesis testing, P and T values and pairplot to visualize the relationships between pairs of variables in a dataset.
 
 
-**Date: 2081/01/04**
+**Date: 2081/01/05**
 
 Work: Learned about the remaining topic and more detail on Day 04 like P and T values and its example within a code.
