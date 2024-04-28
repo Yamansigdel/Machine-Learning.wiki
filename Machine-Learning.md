@@ -25,3 +25,11 @@ Work: Learned about statistics, its terminologies, types, entropy as impurity fi
 **Date: 2081/01/05**
 
 Work: Learned about the remaining topic and more detail on Day 04 like P and T values and its example within a code.
+
+**Date: 2081/01/15**
+
+Work: Learned about linear regression and about simple straight line model function to best fit the training data. W and B as the input parameters of the model and their variation for the different fittings. Equations and plot of model within code for prediction of a new value to the model.
+
+**Date: 2081/01/16**
+
+Work: Learned about Cost funtion. Cost function as a tool to visualize the error surface and intutuining for the right values of w and b for minimum cost.  Cost function visualization in contour graph with interactive libraries of python. 
